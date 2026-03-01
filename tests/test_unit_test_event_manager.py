@@ -5,12 +5,7 @@
 #3. load_data() returns empty structure if the file is missing - doesn't crash the program
 #4 register_for_event() - Ensures you can register for multiple events with the same email. But cannot register for the same event twice.
 #5. checkin_attendee() - Ensures when a registered attendee checks in, "checked-in" becomes true
-#Date: 
-
-#To run tests in this just run "python -m unittest tests.test_unit_test_event_manager"
-#the dots displayed signify successful tests run
-#When tests are run the json file is set up and deleted for testing here. If you want it back - just run the event_manager.py program file and create an event
-#that will auto-create the data.json file again.
+#Date: March 1, 2026
 
 #imports 
 import unittest

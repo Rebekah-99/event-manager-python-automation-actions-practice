@@ -3,12 +3,7 @@
 #1. Register attendee - checks that it's stored correctly - retrieved data later in the expected order
 #2. Register and check-in - checks that report reflects correct values
 #3. Full workflow test from: create event - register - check-in - report - ensuring everything works together as it should.
-#Date: 
-
-#To run tests in this just run "python -m unittest tests.test_integration_event_manager"
-#the dots displayed signify successful tests run
-#When tests are run the json file is set up and deleted for testing here. If you want it back - just run the event_manager.py program file and create an event
-#that will auto-create the data.json file again.
+#Date: March 1, 2026
 
 import unittest
 import os

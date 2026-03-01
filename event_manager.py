@@ -1,6 +1,6 @@
 # Author: Rebekah Driver
 # Description: Assignment 2 - You will create an application that manages events and attendee check-ins.
-# Date: 
+# Date: March 1, 2026
 
 #Imports
 import json
