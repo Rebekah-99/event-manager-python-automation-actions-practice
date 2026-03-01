@@ -1,0 +1,47 @@
+#Name the workflow
+name: CI and Testing
+
+#Trigger to run the workflow
+on:
+  push:
+    branches: master #if you wanted to write multiple branches [ master, main, ** ]
+  pull_request: 
+    branches: master
+
+#Job to run
+jobs:
+  #name of the job
+  build:
+    #The type of runner machine (what kind of virtual machine do we want to run)
+    runs-on: ubuntu-latest
+
+    #Steps we want to run on the runner machine - tasks to be executed
+    steps:
+      #step-1:checkout the code from the repo (download the repo on the runner)
+      - uses: actions/checkout@v4
+      
+      #step-2: set up Python environment
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+
+      #step-3: Install dependencies
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+
+      #step-4:
+      - name: Run Unit Tests
+        run: |
+          python -m unittest tests.test_unit_test_event_manager
+
+      #step-5:
+      - name: Run Integration Tests
+        run: |
+          python -m unittest tests.test_integration_event_manager
+
+      #step-6:
+      - name: Run all tests together
+        run: |
+          python -m unittest discover tests
